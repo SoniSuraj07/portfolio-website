@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Projects Matrix | Suraj Soni</title>
+    <link rel="stylesheet" href="./projects.css" />
+  </head>
+  <body>
+    <main class="main-container">
+      <!-- Top Bar -->
+      <header class="page-header">
+        <a href="./index.html" class="back-link">← Back to Portfolio</a>
+        <h1>Project Matrix</h1>
+      </header>
+
+      <!-- Folder-Tab Layout Wrapper -->
+      <div class="tabbed-workspace">
+        <!-- 4 Connected Folder Tabs -->
+        <nav class="tab-bar" role="tablist" aria-label="Project Categories">
+          <button class="tab-btn active" role="tab" aria-selected="true" data-category="websites">
+            Websites
+          </button>
+          <button class="tab-btn" role="tab" aria-selected="false" data-category="web-apps">
+            Web Apps
+          </button>
+          <button class="tab-btn" role="tab" aria-selected="false" data-category="android">
+            Android
+          </button>
+          <button class="tab-btn" role="tab" aria-selected="false" data-category="ios">
+            iOS Apps
+          </button>
+        </nav>
+
+        <!-- Fixed Box Container Connected to Active Tab -->
+        <section class="projects-box" id="projectsBox">
+          <div class="projects-matrix" id="projectsMatrix">
+            <!-- WEBSITES -->
+            <article class="matrix-card" data-category="websites">
+              <span class="card-badge">Website</span>
+              <h3>Devigner & CySec Portfolio</h3>
+              <p>Responsive portfolio built with custom Flexbox/Grid and dynamic orientation layouts.</p>
+              <div class="card-tags"><span>HTML5</span><span>CSS3</span><span>JS</span></div>
+              <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="card-link">View Repo ↗</a>
+            </article>
+
+            <article class="matrix-card" data-category="websites">
+              <span class="card-badge">Website</span>
+              <h3>Corporate Brand Site</h3>
+              <p>Fast-loading business presence with custom service showcases and lead capture.</p>
+              <div class="card-tags"><span>WordPress</span><span>PHP</span><span>SEO</span></div>
+              <a href="./index.html#contact" class="card-link">Request Demo →</a>
+            </article>
+
+            <article class="matrix-card" data-category="websites">
+              <span class="card-badge">Website</span>
+              <h3>E-Commerce Storefront</h3>
+              <p>Mobile-first online store with product catalog, secure checkout, and SSL setup.</p>
+              <div class="card-tags"><span>Shopify</span><span>Liquid</span><span>UI/UX</span></div>
+              <a href="./index.html#contact" class="card-link">Request Demo →</a>
+            </article>
+
+            <article class="matrix-card" data-category="websites">
+              <span class="card-badge">Website</span>
+              <h3>Startup Launch Page</h3>
+              <p>High-converting single-page product launch site optimized for speed and conversions.</p>
+              <div class="card-tags"><span>HTML5</span><span>CSS3</span><span>Responsive</span></div>
+              <a href="./index.html#contact" class="card-link">Request Demo →</a>
+            </article>
+
+            <!-- WEB APPS -->
+            <article class="matrix-card" data-category="web-apps">
+              <span class="card-badge">Web App</span>
+              <h3>NewEraWorld.com</h3>
+              <p>Scalable web platform for digital services, community resources, and brand storytelling.</p>
+              <div class="card-tags"><span>HTML5</span><span>CSS3</span><span>GitHub Pages</span></div>
+              <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="card-link">View Repo ↗</a>
+            </article>
+
+            <article class="matrix-card" data-category="web-apps">
+              <span class="card-badge">Web App</span>
+              <h3>Admin & HR Web Portal</h3>
+              <p>Web dashboard companion for managing job postings, company profiles, and applicants.</p>
+              <div class="card-tags"><span>Node.js</span><span>MongoDB</span><span>REST API</span></div>
+              <a href="./index.html#contact" class="card-link">Request Walkthrough →</a>
+            </article>
+
+            <!-- ANDROID -->
+            <article class="matrix-card" data-category="android">
+              <span class="card-badge">Android App</span>
+              <h3>Greenotech Hiring App</h3>
+              <p>Full-stack recruitment app where HR teams post jobs and candidates apply directly.</p>
+              <div class="card-tags"><span>Flutter</span><span>Node.js</span><span>MongoDB</span></div>
+              <a href="./index.html#contact" class="card-link">Request Walkthrough →</a>
+            </article>
+
+            <!-- IOS APPS -->
+            <article class="matrix-card" data-category="ios">
+              <span class="card-badge">iOS App</span>
+              <h3>Greenotech (iOS Edition)</h3>
+              <p>Cross-platform iOS build of the Greenotech hiring portal with smooth native UI.</p>
+              <div class="card-tags"><span>Flutter</span><span>Dart</span><span>REST API</span></div>
+              <a href="./index.html#contact" class="card-link">Request Walkthrough →</a>
+            </article>
+          </div>
+
+          <p class="empty-msg" id="emptyMsg" hidden>
+            No projects added in this category yet—more coming soon!
+          </p>
+        </section>
+      </div>
+    </main>
+
+    <script src="./projects.js"></script>
+  </body>
+</html>
