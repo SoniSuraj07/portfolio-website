@@ -471,7 +471,11 @@ body {
 .link-btn:hover {
   text-decoration: underline;
 }
-
+.view-all-wrapper {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 32px;
+}
 /* Coding Profiles Strip */
 .profiles-strip {
   background: #f1f5f9;
