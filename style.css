@@ -922,3 +922,76 @@ body {
     grid-template-columns: 1fr;
   }
 }
+
+/* Typing code background & framed glass hero card */
+.container {
+  position: relative;
+  overflow: hidden;
+}
+
+.hero-code-bg {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+  overflow: hidden;
+  padding: 64px clamp(16px, 4vw, 56px);
+  display: flex;
+  align-items: flex-start;
+  justify-content: flex-start;
+  -webkit-mask-image: linear-gradient(
+    to bottom,
+    transparent 0%,
+    rgba(0, 0, 0, 0.85) 18%,
+    rgba(0, 0, 0, 0.75) 78%,
+    transparent 100%
+  );
+  mask-image: linear-gradient(
+    to bottom,
+    transparent 0%,
+    rgba(0, 0, 0, 0.85) 18%,
+    rgba(0, 0, 0, 0.75) 78%,
+    transparent 100%
+  );
+}
+
+#codeTypingBg {
+  font-family: "JetBrains Mono", monospace;
+  font-size: clamp(0.75rem, 1.15vw, 0.95rem);
+  line-height: 1.85;
+  color: rgba(34, 211, 238, 0.24);
+  white-space: pre-wrap;
+  word-break: break-word;
+  max-width: 900px;
+}
+
+#codeTypingBg::after {
+  content: "▍";
+  color: rgba(34, 211, 238, 0.55);
+  margin-left: 2px;
+  animation: blinkCursor 0.9s steps(1) infinite;
+}
+
+@keyframes blinkCursor {
+  50% {
+    opacity: 0;
+  }
+}
+
+.hero-section {
+  position: relative;
+  z-index: 2;
+  background: rgba(17, 24, 39, 0.56);
+  border: 1px solid rgba(148, 163, 184, 0.16);
+  border-radius: 28px;
+  padding: clamp(28px, 4vw, 56px);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  box-shadow: 0 30px 80px rgba(0, 0, 0, 0.45);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  #codeTypingBg::after {
+    animation: none;
+  }
+}
