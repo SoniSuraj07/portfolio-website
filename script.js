@@ -42,3 +42,54 @@ emailSubmitBtn.addEventListener("click", function () {
 
   window.location.href = mailtoURL;
 });
+
+// Subtle looping code typing animation in hero background
+const codeTarget = document.getElementById("codeTypingBg");
+
+if (codeTarget) {
+  const snippet = [
+    "// Initializing portfolio build...",
+    "const developer = {",
+    '  name: "Suraj Soni",',
+    '  roles: ["Freelancer", "Devigner", "CySecEngineer"],',
+    '  stack: ["HTML", "CSS", "JS", "Flutter", "Node.js", "MongoDB"],',
+    '  security: ["HTTPS/SSL", "Auth Guard", "Firewall", "Backups"],',
+    "};",
+    "",
+    "async function launchProduct(clientIdea) {",
+    "  const ui = await designCleanInterface(clientIdea);",
+    "  const app = await buildResponsiveApp(ui, developer.stack);",
+    "  return hardenSecurity(app, { seo: true, maintenance: '1-year' });",
+    "}",
+    "",
+    "launchProduct('your-next-big-project'); // Ready to deploy ✓",
+  ].join("\n");
+
+  const prefersReduced = window.matchMedia(
+    "(prefers-reduced-motion: reduce)"
+  ).matches;
+
+  if (prefersReduced) {
+    codeTarget.textContent = snippet;
+  } else {
+    let idx = 0;
+
+    function typeNext() {
+      codeTarget.textContent = snippet.slice(0, idx);
+      idx++;
+
+      if (idx <= snippet.length) {
+        const ch = snippet[idx - 1];
+        const delay = ch === "\n" ? 260 : ch === " " ? 18 : 28 + Math.random() * 35;
+        setTimeout(typeNext, delay);
+      } else {
+        setTimeout(() => {
+          idx = 0;
+          typeNext();
+        }, 3200);
+      }
+    }
+
+    typeNext();
+  }
+}
