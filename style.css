@@ -33,7 +33,7 @@ body {
   display: flex;
   justify-content: center;
   align-items: center;
-  padding: 5dvh clamp(16px, 4vw, 64px);
+  padding: 9.5dvh clamp(24px, 6vw, 96px);
 }
 
 .hero-section {
@@ -44,7 +44,7 @@ body {
   align-items: stretch;
   justify-content: space-between;
   height: 100%;
-  gap: clamp(24px, 4vw, 64px);
+  gap: clamp(22px, 3.6vw, 58px);
 }
 
 .profile-section {
@@ -55,11 +55,11 @@ body {
   align-items: center;
   justify-content: space-between;
   text-align: center;
-  gap: 3dvh;
+  gap: 2.7dvh;
 }
 
 .profile-pic {
-  height: min(68dvh, 38vw);
+  height: min(61dvh, 34vw);
   width: auto;
   aspect-ratio: 1 / 1;
   max-width: 100%;
@@ -83,16 +83,16 @@ body {
   flex-direction: row;
   justify-content: center;
   flex-wrap: wrap;
-  gap: clamp(10px, 1.5vw, 20px);
+  gap: clamp(9px, 1.35vw, 18px);
 }
 
 .titles div {
-  font-size: clamp(0.95rem, 2.2dvh, 1.5rem);
+  font-size: clamp(0.86rem, 2dvh, 1.35rem);
   font-weight: 600;
   border-radius: 8px;
   background: #38bdf8;
   color: #0f172a;
-  padding: clamp(8px, 1.4dvh, 16px) clamp(14px, 2vw, 28px);
+  padding: clamp(7px, 1.25dvh, 14px) clamp(13px, 1.8vw, 25px);
 }
 
 .heading-section {
@@ -102,27 +102,27 @@ body {
   flex-direction: column;
   align-items: flex-start;
   justify-content: space-between;
-  gap: 2.5dvh;
+  gap: 2.25dvh;
 }
 
 .heading-section > span,
 .section-badge {
-  font-size: clamp(0.85rem, 2dvh, 1.3rem);
+  font-size: clamp(0.77rem, 1.8dvh, 1.17rem);
   font-weight: 600;
   color: #0284c7;
   background: rgba(56, 189, 248, 0.2);
-  padding: clamp(8px, 1.3dvh, 14px) clamp(16px, 1.8vw, 28px);
+  padding: clamp(7px, 1.17dvh, 13px) clamp(14px, 1.6vw, 25px);
   border-radius: 999px;
   display: inline-block;
 }
 
 .main-heading h1 {
-  font-size: clamp(2.2rem, 8.2dvh, 5rem);
+  font-size: clamp(2rem, 7.4dvh, 4.5rem);
   line-height: 1.08;
 }
 
 .subheading h3 {
-  font-size: clamp(1rem, 3.1dvh, 1.75rem);
+  font-size: clamp(0.9rem, 2.8dvh, 1.58rem);
   font-weight: 400;
   line-height: 1.45;
   color: #475569;
@@ -135,7 +135,7 @@ body {
 
 .cta {
   display: flex;
-  gap: clamp(12px, 2vw, 28px);
+  gap: clamp(11px, 1.8vw, 25px);
   margin-top: 0;
 }
 
@@ -143,8 +143,8 @@ body {
 .btn-primary,
 .btn-secondary {
   text-decoration: none;
-  padding: clamp(12px, 2.4dvh, 24px) clamp(24px, 3vw, 48px);
-  font-size: clamp(1rem, 2.6dvh, 1.6rem);
+  padding: clamp(11px, 2.16dvh, 22px) clamp(22px, 2.7vw, 43px);
+  font-size: clamp(0.9rem, 2.34dvh, 1.44rem);
   font-weight: 600;
   border-radius: 8px;
   cursor: pointer;
@@ -328,7 +328,7 @@ body {
 ========================================= */
 @media (orientation: portrait) {
   .container {
-    padding: 5dvh 16px;
+    padding: 9.5dvh 16px;
   }
 
   .hero-section {
@@ -349,12 +349,12 @@ body {
     width: 100%;
     flex-direction: row;
     justify-content: center;
-    gap: 16px;
+    gap: 14px;
   }
 
   .profile-pic {
-    width: 140px;
-    height: 140px;
+    width: 126px;
+    height: 126px;
     aspect-ratio: 1 / 1;
     flex-shrink: 0;
   }
